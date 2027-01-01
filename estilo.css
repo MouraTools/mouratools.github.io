@@ -57,3 +57,5 @@ footer{padding:28px var(--lado) 48px;border-top:1px solid var(--linha);color:var
 .convites { display: flex; flex-wrap: wrap; gap: 14px 20px; margin: 1.4rem 0 0; }
 .convites a { display: inline-flex; align-items: center; gap: 12px; background: #fff; border: 2px solid var(--placa); border-radius: 8px; padding: 9px 22px 9px 12px; font-weight: 700; text-decoration: none; }
 .convites a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.filme video { display: block; width: 100%; height: auto; max-width: 1180px; border-radius: 14px; background: #0d1b2b; box-shadow: 0 26px 44px -16px #0009; }
+.filme p { margin-top: 1.2em; }
