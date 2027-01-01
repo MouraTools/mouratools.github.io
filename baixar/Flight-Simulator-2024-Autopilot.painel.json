@@ -1,0 +1,930 @@
+{
+ "formato": "painel-tablet",
+ "versao": 1,
+ "jogo": {
+  "nome": "Flight Simulator 2024",
+  "processos": [
+   "FlightSimulator2024"
+  ],
+  "qualquerJanela": false
+ },
+ "comandos": [
+  {
+   "tipo": "simples",
+   "tecla": "comma",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "altimetro",
+   "nome": "Set the altimeter"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lshift+f9",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "vista_painel",
+   "nome": "Close-up of the instruments"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lalt+3",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "guia_pouso",
+   "nome": "Landing path"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lalt+1",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "nomes",
+   "nome": "Show names"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "p",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "pausa",
+   "nome": "Active pause"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "tab",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "tablet",
+   "nome": "Open the in-game tablet"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+1",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "pa",
+   "nome": "Autopilot: on or off"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+f2",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "pa_altitude",
+   "nome": "Hold altitude"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+f5",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "pa_rumo",
+   "nome": "Hold heading"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+f7",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "pa_rota",
+   "nome": "Follow the route"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+f8",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "pa_vertical",
+   "nome": "Vertical speed"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+f1",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "pa_velocidade",
+   "nome": "Hold speed"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+f9",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "pa_nivel",
+   "nome": "Level change"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+f3",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "pa_aproximacao",
+   "nome": "Approach mode"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+f10",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "pa_localizador",
+   "nome": "Capture the localizer"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+f12",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "pa_asas",
+   "nome": "Level the wings"
+  },
+  {
+   "tipo": "duplo",
+   "tecla": "lctrl+pgup",
+   "teclaDesligar": "lctrl+pgdn",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "Up",
+   "nomeDesligado": "Down",
+   "grupo": "",
+   "id": "pa_girar_altitude",
+   "nome": "Selected altitude knob"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+lbracket",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "auto_armar",
+   "nome": "Arm the autothrottle"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+apostrophe",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "auto_soltar",
+   "nome": "Disconnect the autothrottle"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lctrl+rbracket",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "arremeter",
+   "nome": "Go around"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "backslash",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "radio",
+   "nome": "Open or close the radio"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "enter",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "radio_responder",
+   "nome": "Reply to the tower"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "lalt+c",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "radio_copiloto",
+   "nome": "Hand over to the copilot"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "1",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "radio_1",
+   "nome": "Radio: option 1"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "2",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "radio_2",
+   "nome": "Radio: option 2"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "3",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "radio_3",
+   "nome": "Radio: option 3"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "4",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "radio_4",
+   "nome": "Radio: option 4"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "5",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "radio_5",
+   "nome": "Radio: option 5"
+  },
+  {
+   "tipo": "simples",
+   "tecla": "6",
+   "teclaDesligar": "",
+   "modo": "toque",
+   "duracaoMs": 80,
+   "proteger": "nao",
+   "nomeLigado": "On",
+   "nomeDesligado": "Off",
+   "grupo": "",
+   "id": "radio_6",
+   "nome": "Radio: option 6"
+  }
+ ],
+ "painel": {
+  "id": "piloto",
+  "nome": "Autopilot and radio",
+  "tema": {
+   "fundo": "#14181b",
+   "placa": "#39434a",
+   "letra": "#f3f0e6",
+   "luz": "#8fe08a",
+   "acabamento": "cabine"
+  },
+  "areas": [
+   {
+    "nome": "Autopilot",
+    "x": 0,
+    "y": 0,
+    "w": 70,
+    "h": 52,
+    "noCelular": true,
+    "itens": [
+     {
+      "tipo": "botao",
+      "comando": "pa",
+      "rotulo": "On / off",
+      "simbolo": "",
+      "forma": "retangular verde",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 19,
+      "h": 49,
+      "cel": {
+       "x": 0.5,
+       "y": 0.5,
+       "w": 49,
+       "h": 19
+      },
+      "id": "voo-piloto-1-1"
+     },
+     {
+      "tipo": "botao",
+      "comando": "pa_altitude",
+      "rotulo": "Altitude",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 20.5,
+      "y": 0.5,
+      "w": 19,
+      "h": 49,
+      "cel": {
+       "x": 50.5,
+       "y": 0.5,
+       "w": 49,
+       "h": 19
+      },
+      "id": "voo-piloto-1-2"
+     },
+     {
+      "tipo": "botao",
+      "comando": "pa_rumo",
+      "rotulo": "Heading",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 40.5,
+      "y": 0.5,
+      "w": 19,
+      "h": 49,
+      "cel": {
+       "x": 0.5,
+       "y": 20.5,
+       "w": 49,
+       "h": 19
+      },
+      "id": "voo-piloto-1-3"
+     },
+     {
+      "tipo": "botao",
+      "comando": "pa_rota",
+      "rotulo": "Nav",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 60.5,
+      "y": 0.5,
+      "w": 19,
+      "h": 49,
+      "cel": {
+       "x": 50.5,
+       "y": 20.5,
+       "w": 49,
+       "h": 19
+      },
+      "id": "voo-piloto-1-4"
+     },
+     {
+      "tipo": "botao",
+      "comando": "pa_aproximacao",
+      "rotulo": "Approach",
+      "simbolo": "",
+      "forma": "retangular azul",
+      "x": 80.5,
+      "y": 0.5,
+      "w": 19,
+      "h": 49,
+      "cel": {
+       "x": 0.5,
+       "y": 40.5,
+       "w": 49,
+       "h": 19
+      },
+      "id": "voo-piloto-1-5"
+     },
+     {
+      "tipo": "botao",
+      "comando": "pa_velocidade",
+      "rotulo": "Speed",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 0.5,
+      "y": 50.5,
+      "w": 19,
+      "h": 49,
+      "cel": {
+       "x": 50.5,
+       "y": 40.5,
+       "w": 49,
+       "h": 19
+      },
+      "id": "voo-piloto-1-6"
+     },
+     {
+      "tipo": "botao",
+      "comando": "pa_vertical",
+      "rotulo": "V/S",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 20.5,
+      "y": 50.5,
+      "w": 19,
+      "h": 49,
+      "cel": {
+       "x": 0.5,
+       "y": 60.5,
+       "w": 49,
+       "h": 19
+      },
+      "id": "voo-piloto-1-7"
+     },
+     {
+      "tipo": "botao",
+      "comando": "pa_nivel",
+      "rotulo": "Level chg",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 40.5,
+      "y": 50.5,
+      "w": 19,
+      "h": 49,
+      "cel": {
+       "x": 50.5,
+       "y": 60.5,
+       "w": 49,
+       "h": 19
+      },
+      "id": "voo-piloto-1-8"
+     },
+     {
+      "tipo": "botao",
+      "comando": "pa_asas",
+      "rotulo": "Wings level",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 60.5,
+      "y": 50.5,
+      "w": 19,
+      "h": 49,
+      "cel": {
+       "x": 0.5,
+       "y": 80.5,
+       "w": 49,
+       "h": 19
+      },
+      "id": "voo-piloto-1-9"
+     },
+     {
+      "tipo": "botao",
+      "comando": "pa_localizador",
+      "rotulo": "Localizer",
+      "simbolo": "",
+      "forma": "retangular azul",
+      "x": 80.5,
+      "y": 50.5,
+      "w": 19,
+      "h": 49,
+      "cel": {
+       "x": 50.5,
+       "y": 80.5,
+       "w": 49,
+       "h": 19
+      },
+      "id": "voo-piloto-1-10"
+     }
+    ],
+    "id": "voo-piloto-1"
+   },
+   {
+    "nome": "Selected altitude",
+    "x": 71,
+    "y": 0,
+    "w": 29,
+    "h": 52,
+    "noCelular": true,
+    "itens": [
+     {
+      "tipo": "chave",
+      "comando": "pa_girar_altitude",
+      "rotulo": "Altitude",
+      "simbolo": "",
+      "forma": "giro_grande",
+      "x": 0,
+      "y": 0,
+      "w": 100,
+      "h": 100,
+      "cel": null,
+      "id": "voo-piloto-2-1"
+     }
+    ],
+    "id": "voo-piloto-2"
+   },
+   {
+    "nome": "Autothrottle",
+    "x": 0,
+    "y": 53,
+    "w": 24,
+    "h": 47,
+    "noCelular": true,
+    "itens": [
+     {
+      "tipo": "botao",
+      "comando": "auto_armar",
+      "rotulo": "Arm",
+      "simbolo": "",
+      "forma": "retangular verde",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 49,
+      "h": 48,
+      "cel": null,
+      "id": "voo-piloto-3-1"
+     },
+     {
+      "tipo": "botao",
+      "comando": "auto_soltar",
+      "rotulo": "Turn off",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 50.5,
+      "y": 0.5,
+      "w": 49,
+      "h": 48,
+      "cel": null,
+      "id": "voo-piloto-3-2"
+     },
+     {
+      "tipo": "botao",
+      "comando": "arremeter",
+      "rotulo": "Go around",
+      "simbolo": "vtol",
+      "forma": "retangular laranja",
+      "x": 0.5,
+      "y": 50.5,
+      "w": 99,
+      "h": 49,
+      "cel": null,
+      "id": "voo-piloto-3-3"
+     }
+    ],
+    "id": "voo-piloto-3"
+   },
+   {
+    "nome": "Radio",
+    "x": 25,
+    "y": 53,
+    "w": 45,
+    "h": 47,
+    "noCelular": true,
+    "itens": [
+     {
+      "tipo": "botao",
+      "comando": "radio",
+      "rotulo": "Radio",
+      "simbolo": "radio",
+      "forma": "retangular laranja",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 32.33,
+      "h": 39,
+      "cel": {
+       "x": 0.5,
+       "y": 0.5,
+       "w": 32.33,
+       "h": 32
+      },
+      "id": "voo-piloto-4-1"
+     },
+     {
+      "tipo": "botao",
+      "comando": "radio_responder",
+      "rotulo": "Reply",
+      "simbolo": "",
+      "forma": "retangular verde",
+      "x": 33.83,
+      "y": 0.5,
+      "w": 32.33,
+      "h": 39,
+      "cel": {
+       "x": 33.83,
+       "y": 0.5,
+       "w": 32.33,
+       "h": 32
+      },
+      "id": "voo-piloto-4-2"
+     },
+     {
+      "tipo": "botao",
+      "comando": "radio_copiloto",
+      "rotulo": "Copilot",
+      "simbolo": "",
+      "forma": "retangular azul",
+      "x": 67.17,
+      "y": 0.5,
+      "w": 32.33,
+      "h": 39,
+      "cel": {
+       "x": 67.17,
+       "y": 0.5,
+       "w": 32.33,
+       "h": 32
+      },
+      "id": "voo-piloto-4-3"
+     },
+     {
+      "tipo": "botao",
+      "comando": "radio_1",
+      "rotulo": "1",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 0.5,
+      "y": 41.5,
+      "w": 15.67,
+      "h": 58,
+      "cel": {
+       "x": 0.5,
+       "y": 34.5,
+       "w": 32.33,
+       "h": 32
+      },
+      "id": "voo-piloto-4-4"
+     },
+     {
+      "tipo": "botao",
+      "comando": "radio_2",
+      "rotulo": "2",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 17.17,
+      "y": 41.5,
+      "w": 15.67,
+      "h": 58,
+      "cel": {
+       "x": 33.83,
+       "y": 34.5,
+       "w": 32.33,
+       "h": 32
+      },
+      "id": "voo-piloto-4-5"
+     },
+     {
+      "tipo": "botao",
+      "comando": "radio_3",
+      "rotulo": "3",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 33.83,
+      "y": 41.5,
+      "w": 15.67,
+      "h": 58,
+      "cel": {
+       "x": 67.17,
+       "y": 34.5,
+       "w": 32.33,
+       "h": 32
+      },
+      "id": "voo-piloto-4-6"
+     },
+     {
+      "tipo": "botao",
+      "comando": "radio_4",
+      "rotulo": "4",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 50.5,
+      "y": 41.5,
+      "w": 15.67,
+      "h": 58,
+      "cel": {
+       "x": 0.5,
+       "y": 67.5,
+       "w": 32.33,
+       "h": 32
+      },
+      "id": "voo-piloto-4-7"
+     },
+     {
+      "tipo": "botao",
+      "comando": "radio_5",
+      "rotulo": "5",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 67.17,
+      "y": 41.5,
+      "w": 15.67,
+      "h": 58,
+      "cel": {
+       "x": 33.83,
+       "y": 67.5,
+       "w": 32.33,
+       "h": 32
+      },
+      "id": "voo-piloto-4-8"
+     },
+     {
+      "tipo": "botao",
+      "comando": "radio_6",
+      "rotulo": "6",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 83.83,
+      "y": 41.5,
+      "w": 15.67,
+      "h": 58,
+      "cel": {
+       "x": 67.17,
+       "y": 67.5,
+       "w": 32.33,
+       "h": 32
+      },
+      "id": "voo-piloto-4-9"
+     }
+    ],
+    "id": "voo-piloto-4"
+   },
+   {
+    "nome": "Support",
+    "x": 71,
+    "y": 53,
+    "w": 29,
+    "h": 47,
+    "noCelular": true,
+    "itens": [
+     {
+      "tipo": "botao",
+      "comando": "altimetro",
+      "rotulo": "Altimeter",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 32.33,
+      "h": 49,
+      "cel": null,
+      "id": "voo-piloto-5-1"
+     },
+     {
+      "tipo": "botao",
+      "comando": "vista_painel",
+      "rotulo": "Panel view",
+      "simbolo": "",
+      "forma": "retangular",
+      "x": 33.83,
+      "y": 0.5,
+      "w": 32.33,
+      "h": 49,
+      "cel": null,
+      "id": "voo-piloto-5-2"
+     },
+     {
+      "tipo": "botao",
+      "comando": "tablet",
+      "rotulo": "Tablet",
+      "simbolo": "mapa",
+      "forma": "retangular",
+      "x": 67.17,
+      "y": 0.5,
+      "w": 32.33,
+      "h": 49,
+      "cel": null,
+      "id": "voo-piloto-5-3"
+     },
+     {
+      "tipo": "botao",
+      "comando": "guia_pouso",
+      "rotulo": "Landing path",
+      "simbolo": "",
+      "forma": "retangular amarelo",
+      "x": 0.5,
+      "y": 50.5,
+      "w": 32.33,
+      "h": 49,
+      "cel": null,
+      "id": "voo-piloto-5-4"
+     },
+     {
+      "tipo": "botao",
+      "comando": "nomes",
+      "rotulo": "Names",
+      "simbolo": "",
+      "forma": "retangular amarelo",
+      "x": 33.83,
+      "y": 50.5,
+      "w": 32.33,
+      "h": 49,
+      "cel": null,
+      "id": "voo-piloto-5-5"
+     },
+     {
+      "tipo": "botao",
+      "comando": "pausa",
+      "rotulo": "Pause",
+      "simbolo": "",
+      "forma": "retangular laranja",
+      "x": 67.17,
+      "y": 50.5,
+      "w": 32.33,
+      "h": 49,
+      "cel": null,
+      "id": "voo-piloto-5-6"
+     }
+    ],
+    "id": "voo-piloto-5"
+   }
+  ]
+ }
+}

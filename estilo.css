@@ -28,6 +28,8 @@ main{padding:0 var(--lado);max-width:1500px;margin:auto}section{margin:clamp(56p
 .lado{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}.lado figure{max-width:430px;justify-self:center;padding:10px}figcaption{margin-top:20px;color:var(--suave)}
 .lista{padding-left:1.1em;margin:0}.lista li{margin:.5em 0;max-width:62ch}.lista li::marker{color:var(--capa)}
 .galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(30px,3.5vw,48px);padding:10px}
+@media(min-width:861px){.galeria.dois{grid-template-columns:1fr 1fr}}
+#voo .galeria{margin:26px 0}
 .nave .aparelho{margin:36px 10px 0;width:calc(100% - 20px)}
 .jogos{display:flex;flex-wrap:wrap;gap:4px 28px;padding:0;margin:0 0 1.2em;list-style:none;font-size:clamp(1.15rem,2vw,1.5rem);font-weight:700;max-width:30em}
 .grupos{display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(28px,4vw,56px);margin:22px 0 0}.grupos div{border-top:1px solid var(--linha);padding:18px 0 22px}.grupos dt{font-weight:700;font-size:1.25rem;color:var(--grafite)}.grupos dd{margin:4px 0 0}
