@@ -45,3 +45,4 @@ footer{padding:28px var(--lado) 48px;border-top:1px solid var(--linha);color:var
 .vm p { max-width: 62ch; }
 .vm .acao { margin-block: 1.25rem; }
 @media (max-width: 760px) { .vm { grid-template-columns: 1fr; padding: 1.5rem; } }
+.perfil { margin-top: .9rem; }
