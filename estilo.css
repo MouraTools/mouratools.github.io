@@ -39,3 +39,9 @@ footer{padding:28px var(--lado) 48px;border-top:1px solid var(--linha);color:var
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .opcoes + p { margin-top: 1.75rem; }
+.vm { display: grid; grid-template-columns: 280px 1fr; gap: 1.5rem 2.5rem; align-items: start; background: #464646; color: #fff; border-radius: 12px; padding: 2rem; }
+.vm img { display: block; max-width: 100%; height: auto; }
+.vm h2 { margin-top: 0; color: #fff; }
+.vm p { max-width: 62ch; }
+.vm .acao { margin-block: 1.25rem; }
+@media (max-width: 760px) { .vm { grid-template-columns: 1fr; padding: 1.5rem; } }
