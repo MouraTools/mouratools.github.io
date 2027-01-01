@@ -37,3 +37,5 @@ footer{padding:28px var(--lado) 48px;border-top:1px solid var(--linha);color:var
 .so-celular{display:none}
 @media(max-width:860px){.so-celular{display:block;margin-top:.8em!important}.bancada{row-gap:30px}body{font-size:17px}.bancada,.lado,.galeria,.trio{grid-template-columns:1fr}.fatos,.passos,.grupos{grid-template-columns:1fr}.fatos{gap:20px}.vitrine{padding:10px 10px 0}.fone{position:static;width:58%;margin:44px auto 0}.opcoes,.modos{grid-template-columns:1fr}.placa{padding:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.opcoes + p { margin-top: 1.75rem; }
