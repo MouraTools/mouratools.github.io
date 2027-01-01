@@ -52,6 +52,5 @@ footer{padding:28px var(--lado) 48px;border-top:1px solid var(--linha);color:var
 .amostra { margin-top: clamp(40px, 4vw, 60px); }
 .numeros { margin-top: 24px; }
 .cena.grande { min-height: 0; }
-.numeros dt { font-size: clamp(3.4rem, 8vw, 6.4rem); }
 #versoes { scroll-margin-top: 20px; }
 @media (max-width: 860px) { .chamada { grid-template-columns: 1fr; } }
