@@ -46,3 +46,12 @@ footer{padding:28px var(--lado) 48px;border-top:1px solid var(--linha);color:var
 .vm .acao { margin-block: 1.25rem; }
 @media (max-width: 760px) { .vm { grid-template-columns: 1fr; padding: 1.5rem; } }
 .perfil { margin-top: .9rem; }
+.chamada { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
+.chamada h1 { font-size: clamp(2.3rem, 5.2vw, 4.4rem); }
+.chamada .cena { margin: 9px; }
+.amostra { margin-top: clamp(40px, 4vw, 60px); }
+.numeros { margin-top: 24px; }
+.cena.grande { min-height: 0; }
+.numeros dt { font-size: clamp(3.4rem, 8vw, 6.4rem); }
+#versoes { scroll-margin-top: 20px; }
+@media (max-width: 860px) { .chamada { grid-template-columns: 1fr; } }
