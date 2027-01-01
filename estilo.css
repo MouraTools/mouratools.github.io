@@ -55,5 +55,5 @@ footer{padding:28px var(--lado) 48px;border-top:1px solid var(--linha);color:var
 #versoes { scroll-margin-top: 20px; }
 @media (max-width: 860px) { .chamada { grid-template-columns: 1fr; } }
 .convites { display: flex; flex-wrap: wrap; gap: 14px 20px; margin: 1.4rem 0 0; }
-.convites a { border: 2px solid var(--placa); border-radius: 8px; padding: 11px 24px; font-weight: 700; text-decoration: none; }
-.convites a:hover { background: var(--placa); color: #fff; }
+.convites a { display: inline-flex; align-items: center; gap: 12px; background: #fff; border: 2px solid var(--placa); border-radius: 8px; padding: 9px 22px 9px 12px; font-weight: 700; text-decoration: none; }
+.convites a:hover { text-decoration: underline; text-underline-offset: 4px; }
